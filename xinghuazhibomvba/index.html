@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏花直播mv_杏花直播mv在线观看_杏花直播mv精彩回放</title>
+<meta name="description" content="杏花直播mv官方品牌站，汇集杏花直播mv精彩舞台、在线观看入口、精彩回放与热门单曲，感受光影与音乐交织的现场魅力。">
+<meta name="keywords" content="杏花直播mv,杏花直播mv在线观看,杏花直播mv精彩回放,杏花直播mv舞台">
+<link rel="canonical" href="https://www.xinghua-live.example/">
+<meta property="og:title" content="杏花直播mv_杏花直播mv在线观看_杏花直播mv精彩回放">
+<meta property="og:description" content="杏花直播mv官方品牌站，汇集精彩舞台、在线观看入口与精彩回放。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#d94f7c;
+  --brand-dark:#a8325a;
+  --brand-soft:#fbe4ec;
+  --accent:#3f7d92;
+  --accent-soft:#e2f0f4;
+  --ink:#22242c;
+  --ink-2:#4a4e5a;
+  --ink-3:#7b8090;
+  --line:#e6e8ee;
+  --bg:#faf7f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(34,36,44,.08);
+  --shadow-lg:0 16px 44px rgba(34,36,44,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;gap:.25rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 12% -10%,var(--brand-soft) 0%,transparent 60%),
+    radial-gradient(900px 420px at 92% 0%,var(--accent-soft) 0%,transparent 55%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(217,79,124,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(34,36,44,.78);color:#fff;font-size:.8rem;font-weight:700;
+  padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .6rem;line-height:1.3}
+h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:99px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;
+}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);margin:0 0 .5rem;line-height:1.4}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.progress-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.progress-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.progress-list b{color:var(--brand-dark)}
+.meter{height:8px;border-radius:99px;background:var(--line);margin-top:.55rem;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent));width:var(--w,60%)}
+
+/* filter + card grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:.9rem;background:transparent;width:180px;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+@media (max-width:700px){.search-box{margin-left:0;width:100%}.search-box input{width:100%}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;position:relative;padding-left:1.4rem;border-left:2px solid var(--brand-soft)}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:1.3rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;transition:transform .2s ease;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open]{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:800px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff}
+.cta-band h2::after{background:rgba(255,255,255,.7)}
+.cta-band p{margin:0;color:rgba(255,255,255,.9)}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;border:0;border-radius:999px;padding:.72rem 1.1rem;font:inherit;font-size:.92rem;
+  background:rgba(255,255,255,.94);color:var(--ink);
+}
+.cta-form .btn{background:#fff;color:var(--brand-dark)}
+.cta-form .btn:hover{background:#fbe4ec}
+
+/* footer */
+.site-footer{background:#1e2029;color:#c9ccd6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#c9ccd6;font-size:.9rem;display:block;padding:.16rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9aa0af;margin:.5rem 0 0}
+.footer-bottom{border-top:1px solid #333644;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8a90a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(34,36,44,.92);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .28s ease;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">杏花<span>直播mv</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ▾</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#about">品牌解读</a>
+      <a href="#mv">精彩MV</a>
+      <a href="#stage">舞台解析</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">官方舞台影像计划</span>
+          <h1>杏花直播mv：把每一次现场，都做成<em>值得反复回看</em>的音乐影像</h1>
+          <p class="lead">杏花直播mv以多机位直播与电影级后期相结合，记录歌手的真实气息与舞台光影。从开场到返场，从安可到幕后彩排，每一帧影像都可以在线观看，也可以随时调出精彩回放。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#mv">浏览精选影像</a>
+            <a class="btn btn-ghost" href="#about">了解制作理念</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/xinghua-stage-01/960/720" alt="杏花直播mv舞台现场，暖粉灯光照亮主唱与乐队的演出瞬间" loading="eager" width="960" height="720">
+          <figcaption class="hero-badge">2026 冬季公演 · 多机位录制</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><strong>268</strong><span>场直播影像存档</span></div>
+        <div class="stat" role="listitem"><strong>1,940万</strong><span>累计回放观看次数</span></div>
+        <div class="stat" role="listitem"><strong>96</strong><span>合作音乐人与乐队</span></div>
+        <div class="stat" role="listitem"><strong>4K</strong><span>全流程高清制作标准</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>什么是杏花直播mv</h2>
+        <p>杏花直播mv不是简单的现场录像，而是一套完整的音乐影像生产流程：前期舞台设计、收音方案、多机位调度，中期实时导播，后期色彩与声音精修，最终沉淀为可长期播放的作品。</p>
+      </div>
+      <div class="split">
+        <figure class="split-figure">
+          <img src="https://picsum.photos/seed/xinghua-studio-02/900/700" alt="杏花直播mv制作团队在导播台前监看多路画面与音频波形" loading="lazy" width="900" height="700">
+        </figure>
+        <div>
+          <h3>用直播的速度，做影像的品质</h3>
+          <p>传统直播强调即时，容易牺牲细节；传统MV强调后期，又失去了现场的不确定感。杏花直播mv选择把两者缝合在一起：直播端保留真实的呼吸与观众反应，成片端再以剪辑、调色、混音重新组织情绪节奏，让一次演出拥有长期可看的完整形态。</p>
+          <p>我们坚持"现场不改音、影像不造假"的制作原则。画面中的每一次呼应、每一段即兴，都来自当天的真实演奏。正是这种真实，让杏花直播mv的精彩回放在数月之后依然能唤起观众对那一刻的记忆。</p>
+          <ul class="progress-list">
+            <li><b>多机位调度</b> 主唱特写、全景氛围、乐手细节同步记录<div class="meter"><i style="--w:94%"></i></div></li>
+            <li><b>独立收音链路</b> 现场音与观众声分轨，后期可控可调<div class="meter"><i style="--w:88%"></i></div></li>
+            <li><b>影像归档体系</b> 每场直播生成标准片段与精华剪辑<div class="meter"><i style="--w:82%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MV GRID -->
+  <section id="mv">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>杏花直播mv精选影像库</h2>
+        <p>按舞台类型与情绪氛围筛选，找到此刻最想听的那一首。点击标签切换分类，也可以直接输入歌名或歌手名进行检索。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="live">Live 现场</button>
+        <button class="chip" data-filter="acoustic">不插电</button>
+        <button class="chip" data-filter="band">乐队合奏</button>
+        <button class="chip" data-filter="ballad">抒情慢板</button>
+        <label class="search-box">
+          <input type="search" id="mvSearch" placeholder="搜索歌名或歌手…" aria-label="搜索杏花直播mv影像">
+        </label>
+      </div>
+
+      <div class="grid" id="mvGrid">
+        <article class="card" data-cat="live" data-key="杏花雨 林知夏 冬季公演">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-11/640/400" alt="《杏花雨》杏花直播mv现场，主唱林知夏站在粉色光柱下演唱" loading="lazy" width="640" height="400">
+            <span class="tag">Live 现场</span>
+          </figure>
+          <div class="card-body">
+            <h3>《杏花雨》Live 完整版</h3>
+            <p>冬季公演开场曲目，全场灯带自后向前推进，主唱在第二段副歌处加入了一段即兴延伸，成为本场讨论度最高的片段。</p>
+            <div class="card-meta"><span>林知夏</span><span>时长 4:12</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="acoustic" data-key="木吉他 清唱 微光 苏野">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-12/640/400" alt="不插电版《微光》杏花直播mv，一把木吉他配一支麦克风的近景构图" loading="lazy" width="640" height="400">
+            <span class="tag">不插电</span>
+          </figure>
+          <div class="card-body">
+            <h3>《微光》不插电版</h3>
+            <p>只用一把木吉他与一支动圈麦克风完成的极简版本，录制于午夜场，保留了琴颈摩擦与换气声，质感干净到近乎透明。</p>
+            <div class="card-meta"><span>苏野</span><span>时长 3:36</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="band" data-key="潮汐 乐队 合奏 现场">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-13/640/400" alt="乐队杏花直播mv合奏现场，鼓手与贝斯手在蓝色舞台灯光下同步演奏" loading="lazy" width="640" height="400">
+            <span class="tag">乐队合奏</span>
+          </figure>
+          <div class="card-body">
+            <h3>《潮汐》乐队合奏</h3>
+            <p>六人编制完整登场，鼓点与贝斯低频构成流动的推进感，导播在间奏段落切了长达八秒的横移镜头，被观众称为"会呼吸的转场"。</p>
+            <div class="card-meta"><span>潮汐乐队</span><span>时长 5:04</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ballad" data-key="旧信 抒情 慢板 陈亦禾">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-14/640/400" alt="抒情慢板《旧信》杏花直播mv，歌手低头于钢琴旁演唱的侧影" loading="lazy" width="640" height="400">
+            <span class="tag">抒情慢板</span>
+          </figure>
+          <div class="card-body">
+            <h3>《旧信》钢琴慢板</h3>
+            <p>整首歌以钢琴为骨架，人声几乎贴着话筒，尾段留白近十秒。现场观众自发安静下来，只剩琴键余音与远处的一声轻叹。</p>
+            <div class="card-meta"><span>陈亦禾</span><span>时长 4:48</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-key="返场 安可 全场合唱">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-15/640/400" alt="杏花直播mv返场时刻，全场观众举起手机灯光形成星点般的合唱画面" loading="lazy" width="640" height="400">
+            <span class="tag">Live 现场</span>
+          </figure>
+          <div class="card-body">
+            <h3>返场安可·全场合唱</h3>
+            <p>灯光熄灭三十秒后重新亮起的惊喜时刻。主唱放下话筒，让观众的声音填满整个空间，这一片段成为年度回放收藏榜首。</p>
+            <div class="card-meta"><span>多组艺人</span><span>时长 3:20</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="acoustic" data-key="夜航 口琴 民谣 苏野">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-16/640/400" alt="民谣《夜航》杏花直播mv，口琴与吉他在暖黄灯泡下的暖调近景" loading="lazy" width="640" height="400">
+            <span class="tag">不插电</span>
+          </figure>
+          <div class="card-body">
+            <h3>《夜航》口琴民谣</h3>
+            <p>口琴与吉他的即兴对话，中间一段自由变奏不在排练谱内，是当晚临时加入的想法。这种不可复制的注脚，正是直播影像的价值。</p>
+            <div class="card-meta"><span>苏野</span><span>时长 4:02</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="band" data-key="南方 公路 摇滚 舞台">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-17/640/400" alt="摇滚曲目《南方公路》杏花直播mv，吉他手在红色舞台光中用力扫弦" loading="lazy" width="640" height="400">
+            <span class="tag">乐队合奏</span>
+          </figure>
+          <div class="card-body">
+            <h3>《南方公路》摇滚现场</h3>
+            <p>不压缩动态的混音保留了鼓组的冲击感，主镜头从低角度仰拍，舞台烟机在红色侧光里形成缓慢流动的层次。</p>
+            <div class="card-meta"><span>公路三号</span><span>时长 4:36</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ballad" data-key="晚安 慢板 弦乐 陈亦禾">
+          <figure>
+            <img src="https://picsum.photos/seed/xinghua-mv-18/640/400" alt="弦乐编配的抒情作品《晚安》杏花直播mv，暖色聚光下的独唱舞台" loading="lazy" width="640" height="400">
+            <span class="tag">抒情慢板</span>
+          </figure>
+          <div class="card-body">
+            <h3>《晚安》弦乐编制</h3>
+            <p>六人弦乐组在侧台原位录制，中提琴的低音线条与主唱音域刚好错开，形成贴近耳语又保持距离的听感。</p>
+            <div class="card-meta"><span>陈亦禾</span><span>时长 4:26</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="0">♡ 点赞 <b>0</b></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGE -->
+  <section id="stage">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>舞台解析：一段杏花直播mv是怎样诞生的</h2>
+        <p>从勘场到上线，一支完整的现场影像通常要经历六个环节。我们把关键节点整理出来，方便合作艺人与观众理解每一帧背后的工作。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <time>环节 01 · 勘场与机位规划</time>
+              <h3>在演出之前先看见画面</h3>
+              <p>我们会在正式演出前完成一次空场勘场，标记灯位、声场反射点与安全通道，并据此绘制机位图。主唱动线、乐手站位、屏幕遮挡都会影响最终的镜头语言。</p>
+            </div>
+            <div class="tl-item">
+              <time>环节 02 · 收音方案设计</time>
+              <h3>让声音先于画面被确认</h3>
+              <p>现场音采用主备双路，观众环境声单独拾取后混入。这样既能在成片中保留现场的热度，又能在后期把细节清晰度补回来。</p>
+            </div>
+            <div class="tl-item">
+              <time>环节 03 · 导播与后期精修</time>
+              <h3>实时决策与二次创作并行</h3>
+              <p>导播在台上做实时切换，后期则根据录音分轨重新整理情绪起伏。两者不是重复劳动，而是让同一场演出拥有"即时版"与"成片版"两种观看体验。</p>
+            </div>
+            <div class="tl-item">
+              <time>环节 04 · 上线与回放归档</time>
+              <h3>让影像拥有第二次生命</h3>
+              <p>直播结束后二十四小时内完成精华剪辑上线，完整版进入影像库。观众可以按歌名、歌手、舞台类型检索，随时调出想重温的那一段。</p>
+            </div>
+          </div>
+        </div>
+        <figure class="split-figure">
+          <img src="https://picsum.photos/seed/xinghua-stage-03/900/760" alt="杏花直播mv的舞台侧台视角，音频工程师在调音台前调整参数" loading="lazy" width="900" height="760">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>杏花直播mv动态资讯</h2>
+        <p>演出排期、影像上线、幕后故事与观众反馈，集中在这里更新。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026 年 12 月 1 日</time>
+          <h3>冬季公演影像全集上线</h3>
+          <p>为期三天的冬季公演共产生 21 段可回放影像，其中《杏花雨》Live 完整版在首日便获得大量收藏。不插电专场因观众反馈热烈，已确定追加一场午夜场录制。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 11 月 18 日</time>
+          <h3>影像库新增按情绪标签筛选</h3>
+          <p>除了舞台类型，影像库现在支持按情绪氛围浏览，慢板、明快、叙述型三类标签可以帮助观众更快找到与自己此刻状态相符的现场片段。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 10 月 27 日</time>
+          <h3>与六支独立乐队达成长期合作</h3>
+          <p>未来一年，这些乐队将带来各自的专场直播与合奏企划。我们会在乐队编制、编曲尝试与即兴段落上给予更大的影像表达空间。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 9 月 9 日</time>
+          <h3>夜间录制工艺升级</h3>
+          <p>针对低照度场景，我们更新了感光与降噪流程，使夜景舞台的暗部层次更加干净。这一改进首先应用于午夜不插电系列。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于观看、回放与合作，这里整理了观众与艺人团队最常提出的疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>杏花直播mv的精彩回放会保留多久？</summary>
+          <p>常规现场影像进入公共影像库后会长期保留，可按歌名与歌手检索；部分限定场次会标注有效期，具体以对应影像页面的说明为准。</p>
+        </details>
+        <details>
+          <summary>在线观看需要注册账号吗？</summary>
+          <p>浏览与观看无需注册。收藏、点赞与个人重温列表需要登录后使用，你的收藏状态会随账号同步。</p>
+        </details>
+        <details>
+          <summary>为什么同一首歌会有不同舞台版本？</summary>
+          <p>现场编曲会随编制、场地与情绪发生变化。同一作品在不同场次可能有完整乐队版、不插电版与弦乐版，它们记录的是不同时间里的理解。</p>
+        </details>
+        <details>
+          <summary>独立乐队如何申请参与录制？</summary>
+          <p>可通过页面的合作入口提交乐队资料与近期演出片段。我们会根据编制、曲目完整度与现场稳定性安排试录沟通。</p>
+        </details>
+        <details>
+          <summary>直播画面与回放版本有差异吗？</summary>
+          <p>直播间是实时导播版本，回放版本会在音画对齐、色彩与噪点上进一步精修，观看体验更接近成片标准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入杏花直播mv的下一场录制</h2>
+          <p>无论你是想登台的音乐人，还是想把现场留成作品的主办方，都可以留下联系方式。我们会在三个工作日内回复，并附上近期排期与机位方案参考。</p>
+        </div>
+        <form class="cta-form" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="你的邮箱地址" aria-label="输入邮箱地址" required>
+          <button class="btn" type="submit">提交合作意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>杏花直播mv</h4>
+        <p>专注现场音乐影像的制作与归档，把每一次值得纪念的演出，留成能被反复观看的作品。</p>
+        <p>影像库持续更新，欢迎按歌名、歌手与舞台类型检索。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">品牌解读</a>
+        <a href="#mv">精彩MV</a>
+        <a href="#stage">舞台解析</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div>
+        <h4>影像分类</h4>
+        <a href="#mv">Live 现场</a>
+        <a href="#mv">不插电</a>
+        <a href="#mv">乐队合奏</a>
+        <a href="#mv">抒情慢板</a>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <a href="#join">合作入口</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 杏花直播mv · 现场音乐影像计划</span>
+      <span>页面更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杏花直播mv",
+  "alternateName": "杏花直播mv在线观看",
+  "url": "https://www.xinghua-live.example/",
+  "description": "杏花直播mv官方品牌站，提供精彩舞台、在线观看入口、精彩回放与热门单曲影像。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xinghua-live.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mvGrid .card'));
+  var searchInput = document.getElementById('mvSearch');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var key = (card.dataset.key || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = document.getElementById('mvEmpty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'mvEmpty';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的影像，换个关键词或切换分类试试。';
+        document.getElementById('mvGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 160);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = parseInt(btn.dataset.like || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      num += liked ? 1 : -1;
+      if(num < 0) num = 0;
+      btn.dataset.like = String(num);
+      btn.querySelector('b').textContent = num;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 合作表单提示 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail');
+    if(!email.value.trim()){
+      showToast('请先填写邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('合作意向已提交，我们会尽快回复你');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

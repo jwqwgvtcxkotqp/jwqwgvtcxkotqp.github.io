@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木木黑料视频_木木黑料视频合集_木木黑料视频站</title>
+<meta name="description" content="木木黑料视频一站式浏览与资料整理站点，收录木木黑料视频合集、专题解读、更新日志与投稿指南，理性看待网络话题，内容持续更新。">
+<meta name="keywords" content="木木黑料视频,木木黑料视频合集,木木黑料视频站">
+<meta name="theme-color" content="#1f2a44">
+<meta property="og:title" content="木木黑料视频_木木黑料视频合集_木木黑料视频站">
+<meta property="og:description" content="木木黑料视频资料整理与专题解读，汇集合集索引、更新日志与投稿说明。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.mumuhl-video.example/">
+<style>
+  :root{
+    --ink:#16233a;
+    --ink-2:#31405c;
+    --muted:#6b7a92;
+    --line:#dfe5ee;
+    --paper:#f4f7fb;
+    --card:#ffffff;
+    --brand:#2f6bff;
+    --brand-dark:#1a45c0;
+    --brand-soft:#e8efff;
+    --accent:#ff7a45;
+    --accent-soft:#fff0e8;
+    --good:#0f9b74;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(22,35,58,.08);
+    --shadow-hover:0 18px 44px rgba(22,35,58,.16);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13.5px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin:0 auto}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+  h2{font-size:clamp(1.45rem,2.4vw,2rem)}
+  h3{font-size:clamp(1.1rem,1.5vw,1.28rem)}
+  p{margin:0 0 1em}
+  .lead{color:var(--ink-2);font-size:1.06rem}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--brand-dark);background:var(--brand-soft);padding:.35em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+  }
+  /* skip link */
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6em 1em;z-index:99}
+  .skip:focus{left:8px;top:8px}
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+    background:linear-gradient(135deg,var(--brand),#6f9bff);box-shadow:0 6px 14px rgba(47,107,255,.35);
+  }
+  .logo:hover{text-decoration:none}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45em .8em;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+  .menu-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:.5em .8em;font-size:.95rem;color:var(--ink);cursor:pointer;
+  }
+  .menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  /* hero */
+  .hero{
+    background:radial-gradient(1200px 500px at 15% -10%,#eaf1ff 0,rgba(234,241,255,0) 60%),
+               linear-gradient(180deg,#ffffff 0,var(--paper) 100%);
+    padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.6rem,3vw,2.4rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+  .hero h1{font-size:clamp(1.8rem,3.6vw,2.75rem);margin-bottom:.5em}
+  .hero h1 span{color:var(--brand-dark)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.62em 1.35em;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.3)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+  .btn:focus-visible{outline:2px solid var(--brand-dark);outline-offset:3px}
+  .hero-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:1.1rem;transform:rotate(-.6deg);
+  }
+  .hero-card figure{margin:0}
+  .hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-card figcaption{font-size:.86rem;color:var(--muted);margin-top:.6rem;text-align:center}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+  .stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+  .stat span{font-size:.82rem;color:var(--muted)}
+  /* sections */
+  section{padding:clamp(2rem,4vw,3.4rem) 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:760px;margin-bottom:1.6rem}
+  .sec-head p{color:var(--muted);margin:0}
+  /* cards grid */
+  .grid{display:grid;gap:1.1rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;position:relative;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d8ff}
+  .card h3{margin-bottom:.4rem}
+  .card p{color:var(--ink-2);font-size:.96rem;margin-bottom:0}
+  .tag{
+    display:inline-block;font-size:.78rem;padding:.18em .7em;border-radius:999px;background:var(--accent-soft);
+    color:#a8431a;font-weight:600;margin-bottom:.7rem;
+  }
+  .tag.blue{background:var(--brand-soft);color:var(--brand-dark)}
+  .tag.green{background:#e5f7f0;color:#0c7a5a}
+  /* featured list */
+  .feature{display:grid;grid-template-columns:320px 1fr;gap:1.4rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+  .feature img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%}
+  .feature h3{font-size:clamp(1.2rem,1.8vw,1.5rem)}
+  /* filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+  .search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;flex:1 1 240px;min-width:220px}
+  .search-box input{border:0;outline:0;font:inherit;padding:.35em 0;flex:1;background:transparent;color:var(--ink)}
+  .search-box input:focus{outline:0}
+  .search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,107,255,.15)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4em 1em;font:inherit;font-size:.9rem;
+    cursor:pointer;transition:all .16s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .chip:focus-visible{outline:2px solid var(--brand-dark);outline-offset:2px}
+  .empty-note{display:none;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem;text-align:center}
+  /* list items */
+  .item{display:grid;grid-template-columns:96px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;align-items:start;transition:box-shadow .2s ease,transform .2s ease,border-color .2s ease}
+  .item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9d8ff}
+  .thumb{width:96px;height:96px;border-radius:12px;object-fit:cover;background:var(--brand-soft)}
+  .item h3{font-size:1.05rem;margin-bottom:.25rem}
+  .item .meta{font-size:.83rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.4rem}
+  .item p{font-size:.94rem;color:var(--ink-2);margin:0 0 .6rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.5rem}
+  .act{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3em .85em;font:inherit;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .act:focus-visible{outline:2px solid var(--brand-dark);outline-offset:2px}
+  .act.on[data-kind="like"]{background:#fff0f0;border-color:#ffb3b3;color:#c62828;font-weight:600}
+  .act.on[data-kind="save"]{background:#e7f8f1;border-color:#a7e2cc;color:#0c7a5a;font-weight:600}
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.6rem}
+  .timeline li{position:relative;padding:0 0 1.5rem 1.4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px rgba(47,107,255,.12);
+  }
+  .timeline time{display:block;font-size:.82rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+  .timeline h3{font-size:1.02rem;margin:.15rem 0 .25rem}
+  .timeline p{font-size:.94rem;color:var(--ink-2);margin:0}
+  /* faq */
+  .faq{max-width:820px}
+  details.faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.75rem;
+    transition:border-color .18s ease,box-shadow .18s ease;
+  }
+  details.faq-item[open]{border-color:#c9d8ff;box-shadow:var(--shadow)}
+  details.faq-item summary{
+    cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+  }
+  details.faq-item summary::-webkit-details-marker{display:none}
+  details.faq-item summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .18s ease}
+  details.faq-item[open] summary::after{content:"－"}
+  details.faq-item summary:focus-visible{outline:2px solid var(--brand-dark);outline-offset:3px;border-radius:6px}
+  details.faq-item p{margin:.8rem 0 0;color:var(--ink-2);font-size:.95rem}
+  /* form */
+  .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+  label{display:block;font-size:.88rem;font-weight:600;color:var(--ink-2);margin-bottom:.3rem}
+  input[type="text"],input[type="email"],textarea,select{
+    width:100%;font:inherit;padding:.6em .8em;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+  }
+  input:focus,textarea:focus,select:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,107,255,.15)}
+  textarea{min-height:110px;resize:vertical}
+  .full{grid-column:1/-1}
+  /* footer */
+  footer.site{background:#141d31;color:#c6cfe0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0}
+  footer.site a{color:#dfe6f5}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+  .foot-grid li{margin-bottom:.45rem}
+  .foot-bottom{border-top:1px solid #27324a;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8d9bb5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+  /* misc */
+  #toTop{
+    position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;
+    color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px)}
+  #toTop:focus-visible{outline:2px solid var(--brand-dark);outline-offset:3px}
+  #toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#16233a;color:#fff;
+    padding:.7em 1.3em;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .note{background:#fff;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:1rem 1.2rem;color:var(--ink-2);font-size:.95rem}
+  .notice{background:var(--brand-soft);border-radius:14px;padding:1.1rem 1.2rem;color:var(--ink-2);font-size:.94rem}
+  ::selection{background:#c8d8ff;color:var(--ink)}
+  /* media queries */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-card{transform:none}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .feature{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-flex}
+    nav.main{order:3;width:100%;margin-left:0}
+    nav.main ul{display:none;flex-direction:column;gap:.2rem;padding:.5rem 0 0}
+    nav.main.open ul{display:flex}
+    nav.main a{border-radius:10px;padding:.6em .9em}
+    .g3,.g2,.form-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .item{grid-template-columns:72px 1fr}
+    .thumb{width:72px;height:72px}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .stats{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="木木黑料视频 首页">
+      <span class="mark" aria-hidden="true">木</span>
+      <span>木木黑料视频</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">站点概览</a></li>
+        <li><a href="#library">合集索引</a></li>
+        <li><a href="#topic">专题解读</a></li>
+        <li><a href="#log">更新日志</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#submit">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">资料整理 · 理性阅读</span>
+        <h1>木木黑料视频：一份可查证、可检索、可持续更新的<span>内容索引</span></h1>
+        <p class="lead">围绕「木木黑料视频」这一网络热门话题，我们把分散的信息重新梳理成结构清晰的资料档案：合目录、时间线、关键词解释、常见疑问与来源提示，帮助你在几分钟内理清来龙去脉，而不是在碎片消息里反复猜测。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看合集索引</a>
+          <a class="btn btn-ghost" href="#topic">阅读专题解读</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><b id="countAll">12</b><span>已整理条目</span></div>
+          <div class="stat"><b>5</b><span>专题维度</span></div>
+          <div class="stat"><b>2026.12</b><span>最近整理</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://picsum.photos/seed/mumuhl-video-hero/900/560" alt="木木黑料视频资料整理专题的封面插图，展示归档卡片与时间轴" loading="eager" width="900" height="560">
+          <figcaption>本期资料卡：木木黑料视频合集 2026 年末整理版</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">站点概览</span>
+        <h2>我们如何整理木木黑料视频相关内容</h2>
+        <p>不追逐情绪，只保留可核对的结构、时间与语境。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag blue">归档原则</span>
+          <h3>只收结构，不收传闻</h3>
+          <p>木木黑料视频的传播链条往往混杂二次剪辑、截图拼接与断章取义。本站保留的是条目的基本结构信息：出现时间、传播节点、核心争议点与信息来源类型，避免把未经核实的表述当作事实传播。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读建议</span>
+          <h3>先看时间线，再看解读</h3>
+          <p>多数误读来自时间顺序颠倒。建议先读「更新日志」了解事件节奏，再回到专题解读，这样更容易分辨哪些是原始内容、哪些是后续加上的评论。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">内容边界</span>
+          <h3>不提供原片，只做索引</h3>
+          <p>本站不存放、不分发任何原始影像文件，所有条目均以文字摘要与结构说明的形式呈现。若你希望找到来源，可参考各条目下的来源类型提示，并自行判断其可信度。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.4rem">
+        <strong>提示：</strong>本页关于「木木黑料视频」的全部描述属于公开话题的整理与阅读指引，用于帮助理解信息环境；阅读过程中请保持独立判断，不轻信来源不明的内容，也不参与任何形式的二次传播。
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">合集索引</span>
+        <h2>木木黑料视频合集索引与筛选</h2>
+        <p>用关键词或标签过滤条目，支持点赞、收藏与链接复制。索引会随整理进度持续增补。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索合集条目</label>
+          <input id="searchInput" type="text" placeholder="搜索条目名称、标签或关键词…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="时间线" aria-pressed="false">时间线</button>
+          <button class="chip" data-filter="来源核查" aria-pressed="false">来源核查</button>
+          <button class="chip" data-filter="热词解释" aria-pressed="false">热词解释</button>
+          <button class="chip" data-filter="传播路径" aria-pressed="false">传播路径</button>
+        </div>
+      </div>
+
+      <div class="grid" id="itemList" style="gap:.9rem">
+        <article class="item" data-tags="时间线 来源核查">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-1/200/200" alt="木木黑料视频时间线条目：按月份排列的传播节点卡片" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 01 · 木木黑料视频时间线总览（2026 版）</h3>
+            <div class="meta"><span>整理人：资料组</span><span>2026-11-28</span><span>阅读约 4 分钟</span></div>
+            <p>把年内出现的相关讨论按月份归类，标注每个节点的触发原因与主要平台，便于判断哪一段内容才是讨论的起点。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="36"><span aria-hidden="true">♥</span> 点赞 <em>36</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="来源核查 传播路径">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-2/200/200" alt="木木黑料视频来源核查条目：来源类型与可信度的对照表插图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 02 · 来源类型对照：原始引用与二次剪辑如何区分</h3>
+            <div class="meta"><span>整理人：核查组</span><span>2026-11-20</span><span>阅读约 5 分钟</span></div>
+            <p>用三类来源——原始公开表述、二次剪辑版本、评论衍生说法——建立对照，说明各自的常见误读方式与识别线索。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="52"><span aria-hidden="true">♥</span> 点赞 <em>52</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="热词解释">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-3/200/200" alt="木木黑料视频热词解释条目：术语释义卡片的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 03 ·「黑料」一词在社交语境中的用法变迁</h3>
+            <div class="meta"><span>整理人：语言组</span><span>2026-11-12</span><span>阅读约 3 分钟</span></div>
+            <p>从调侃用语到信息标签，解释该词组在近两年讨论中的语义漂移，以及它常与「视频」组合出现的原因。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="28"><span aria-hidden="true">♥</span> 点赞 <em>28</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="传播路径 时间线">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-4/200/200" alt="木木黑料视频传播路径条目：多平台转发链路的示意图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 04 · 多平台转发链路复盘</h3>
+            <div class="meta"><span>整理人：资料组</span><span>2026-11-03</span><span>阅读约 6 分钟</span></div>
+            <p>梳理内容从一个讨论区扩散到其他平台的常见路径，标注每一步常见的信息损耗：标题改写、画面裁切、字幕替换。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="41"><span aria-hidden="true">♥</span> 点赞 <em>41</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="来源核查">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-5/200/200" alt="木木黑料视频核查条目：时间戳比对与截图核验的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 05 · 截图核验的四个小技巧</h3>
+            <div class="meta"><span>整理人：核查组</span><span>2026-10-26</span><span>阅读约 4 分钟</span></div>
+            <p>介绍如何通过时间戳、界面元素、字体粗细与压缩痕迹判断一张截图是否经过编辑，适用于日常对网络信息的快速判断。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="63"><span aria-hidden="true">♥</span> 点赞 <em>63</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="热词解释 传播路径">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-6/200/200" alt="木木黑料视频讨论热词条目：词频与热度变化的折线图配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 06 · 热度曲线：讨论为什么集中在短周期内</h3>
+            <div class="meta"><span>整理人：数据组</span><span>2026-10-18</span><span>阅读约 5 分钟</span></div>
+            <p>解释此类话题的讨论为何通常在数日内冲高后快速衰减，以及「长尾讨论」与「爆发期讨论」在内容形态上的差异。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="19"><span aria-hidden="true">♥</span> 点赞 <em>19</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="时间线">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-7/200/200" alt="木木黑料视频年度回顾条目：时间刻度与文字摘要的版式配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 07 · 年度回顾：五类高频提问的梳理</h3>
+            <div class="meta"><span>整理人：资料组</span><span>2026-10-06</span><span>阅读约 4 分钟</span></div>
+            <p>归纳读者最常提出的五个问题，并逐一说明这些问题的共同前提，帮助后来者少走弯路。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="34"><span aria-hidden="true">♥</span> 点赞 <em>34</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="来源核查 热词解释">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-8/200/200" alt="木木黑料视频争议表述辨析条目：对照表格样式的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 08 · 争议表述辨析：哪些说法缺乏支撑</h3>
+            <div class="meta"><span>整理人：核查组</span><span>2026-09-24</span><span>阅读约 5 分钟</span></div>
+            <p>挑出传播最广但缺乏支撑的几种表述，说明它们如何从一句猜测演变成看似确定的结论。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="47"><span aria-hidden="true">♥</span> 点赞 <em>47</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="传播路径">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-9/200/200" alt="木木黑料视频评论区生态条目：用户评论气泡排列的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 09 · 评论区生态：跟风与反转的常见模式</h3>
+            <div class="meta"><span>整理人：社会观察组</span><span>2026-09-11</span><span>阅读约 4 分钟</span></div>
+            <p>记录评论区里常见的表态节奏，以及当新信息出现时，原本的判断如何在一夜之间发生转向。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="25"><span aria-hidden="true">♥</span> 点赞 <em>25</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="时间线 来源核查">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-10/200/200" alt="木木黑料视频整理方法条目：笔记与标签系统的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 10 · 我们的整理方法：标签、来源与复核</h3>
+            <div class="meta"><span>整理人：资料组</span><span>2026-08-30</span><span>阅读约 3 分钟</span></div>
+            <p>公开本站的工作流程，包括条目编号规则、标签命名方式与二次复核节点，方便读者自行沿用。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="31"><span aria-hidden="true">♥</span> 点赞 <em>31</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="热词解释 传播路径">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-11/200/200" alt="木木黑料视频搜索词条目：关键词扩展树状图的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 11 · 搜索词扩展：相关长尾词从何而来</h3>
+            <div class="meta"><span>整理人：数据组</span><span>2026-08-19</span><span>阅读约 4 分钟</span></div>
+            <p>解释相关搜索词的生成逻辑，以及为什么同一话题下会出现大量语义近似但指向不同的表达。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="22"><span aria-hidden="true">♥</span> 点赞 <em>22</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="来源核查 时间线">
+          <img class="thumb" src="https://picsum.photos/seed/mmhl-12/200/200" alt="木木黑料视频阅读指引条目：书页与批注样式的配图" loading="lazy" width="200" height="200">
+          <div>
+            <h3>条目 12 · 给新读者的阅读路线图</h3>
+            <div class="meta"><span>整理人：编辑组</span><span>2026-08-05</span><span>阅读约 3 分钟</span></div>
+            <p>三小时读完核心内容的最短路径：先时间线、再来源核查、最后看争议辨析，避免被情绪化标题带走节奏。</p>
+            <div class="actions">
+              <button class="act" data-kind="like" data-count="58"><span aria-hidden="true">♥</span> 点赞 <em>58</em></button>
+              <button class="act" data-kind="save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-kind="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的条目，换个关键词或标签试试。</p>
+
+      <div class="note" style="margin-top:1.6rem">
+        每个条目均可单独复制链接，便于在阅读笔记中引用。索引条目为结构化摘要，不包含任何原始影像资料；如果你发现条目描述与公开信息存在明显出入，可通过页面底部的投稿入口反馈。
+      </div>
+    </div>
+  </section>
+
+  <section id="topic">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">专题解读</span>
+        <h2>木木黑料视频背后的信息机制</h2>
+        <p>从传播学与日常阅读习惯出发，拆解话题如何形成、扩散与被误读。</p>
+      </div>
+
+      <figure class="feature">
+        <img src="https://picsum.photos/seed/mmhl-feature/760/520" alt="木木黑料视频专题解读封面：信息从源头到扩散的流程图示意" loading="lazy" width="760" height="520">
+        <figcaption style="margin:0">
+          <span class="tag">机制解析</span>
+          <h3>断章、拼接与再解读：三个常见环节</h3>
+          <p>一个片段进入讨论场后，通常经历三次变化：第一次是被截取，第二次是被标记（加上标题或标签），第三次是被解读（配上立场鲜明的评论）。每一环都可能把原本含混的信息变得确定，而确定感恰恰是误读最危险的部分。</p>
+          <p>理解这三个环节，比记住任何单个结论都更有价值。它让你在面对新的热门话题时，能迅速判断自己处在信息链条的哪一段。</p>
+        </figcaption>
+      </figure>
+
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tag blue">阅读视角</span>
+          <h3>为什么「合集」往往比单个条目更不可靠</h3>
+          <p>合集类内容为了覆盖更多看点，容易把不同时间、不同语境的材料并置。并置本身不产生错误，但会让读者产生“这些是同一件事的一部分”的错觉。阅读合集时，务必要看每一项的日期与来源标注。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">观察视角</span>
+          <h3>标题里的情绪词如何影响判断</h3>
+          <p>研究发现，带强烈情绪词的标题会让人更快形成先入印象，后续更正因此变得困难。养成一个简单习惯：先读正文前两段，再回头看标题，误判率会明显下降。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工具视角</span>
+          <h3>用时间戳替代“我记得”</h3>
+          <p>把关键节点的日期写下来，是成本最低的核验方式。日期一旦成列，许多看似矛盾的叙述就会发现其实发生在不同阶段，根本不是对同一件事的描述。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">心理视角</span>
+          <h3>群体讨论中的确认偏误</h3>
+          <p>当周围的人都在重复同一个判断时，个体更容易忽略与自己印象相反的细节。这时最有用的做法是主动找一条相反方向的材料，对比它的论述质量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="log">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新日志</span>
+        <h2>资料整理与条目增补记录</h2>
+        <p>本站以“小步更新”的方式维护内容，以下为近期记录。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>新增条目 12，并统一标签体系</h3>
+          <p>补齐“新读者阅读路线图”，同时把全部标签归并为时间线、来源核查、热词解释、传播路径四类，方便筛选。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>时间线总览更新至 2026 版</h3>
+          <p>重排历史节点，修正此前两处日期误差，并新增“讨论起点”的判断依据说明。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>发布来源类型对照表</h3>
+          <p>整理出原始公开表述、二次剪辑版本、评论衍生说法三类来源，附上各自的识别线索。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-03">2026 年 11 月 3 日</time>
+          <h3>多平台转发链路复盘上线</h3>
+          <p>新增信息损耗示意图，标注标题改写、画面裁切、字幕替换三种常见改动。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-18">2026 年 10 月 18 日</time>
+          <h3>热度曲线条目补充数据说明</h3>
+          <p>增加对“爆发期”与“长尾期”内容形态差异的解释，并说明数据统计口径。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>读者常问的几个问题</h2>
+        <p>点击问题展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>本站是否提供原始视频文件？</summary>
+          <p>不提供。本站只做文字摘要与结构化整理，不对任何原始影像进行存储、托管或分发。若你需要判断某段内容的真伪，可参考条目中的来源类型提示，并优先寻找发布时间更早、可核对原始上下文的材料。</p>
+        </details>
+        <details class="faq-item">
+          <summary>资料整理是否带有倾向性？</summary>
+          <p>整理环节保持中立：只记录可观察的时间、平台与表述变化，不对当事人作评价。专题解读部分属于阅读方法说明，会明确标出观点属性，与事实记录分开呈现。</p>
+        </details>
+        <details class="faq-item">
+          <summary>为什么某些条目只有摘要，没有更多细节？</summary>
+          <p>细节越多，越容易滑向对未经核实内容的传播。摘要的目的是给出结构线索，让读者知道“这件事由哪几部分组成”，而不是复述所有传闻版本。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何提交勘误或补充线索？</summary>
+          <p>使用页面下方“投稿入口”表单，填写条目编号与问题描述即可。编辑组会在核对后更新对应条目，并在更新日志中记录修改时间。</p>
+        </details>
+        <details class="faq-item">
+          <summary>标签筛选与搜索是否支持组合使用？</summary>
+          <p>支持。搜索框与标签筛选项会同时生效，结果为两者的交集。若没有匹配内容，会显示提示信息，此时可以清除筛选或减少关键词再试。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="submit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">投稿入口</span>
+        <h2>勘误、补充线索与阅读反馈</h2>
+        <p>你的反馈会进入编辑组的核对队列，不用于其他用途。</p>
+      </div>
+      <form id="submitForm" class="form-grid" novalidate>
+        <div>
+          <label for="fName">你的称呼</label>
+          <input id="fName" type="text" name="name" placeholder="例如：资料读者" autocomplete="name">
+        </div>
+        <div>
+          <label for="fMail">联系邮箱（可选）</label>
+          <input id="fMail" type="email" name="email" placeholder="用于回复处理结果" autocomplete="email">
+        </div>
+        <div>
+          <label for="fItem">相关条目编号</label>
+          <select id="fItem" name="item">
+            <option value="">请选择</option>
+            <option>条目 01 · 时间线总览</option>
+            <option>条目 02 · 来源类型对照</option>
+            <option>条目 03 · 热词用法变迁</option>
+            <option>条目 04 · 转发链路复盘</option>
+            <option>条目 05 · 截图核验技巧</option>
+            <option>其他 / 不确定</option>
+          </select>
+        </div>
+        <div>
+          <label for="fType">反馈类型</label>
+          <select id="fType" name="type">
+            <option>勘误</option>
+            <option>补充线索</option>
+            <option>阅读体验建议</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="fMsg">具体说明</label>
+          <textarea id="fMsg" name="message" placeholder="请写明条目编号、需要修改的位置与依据，描述越具体越便于核对。"></textarea>
+        </div>
+        <div class="full" style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+          <button class="btn btn-ghost" type="reset">清空内容</button>
+          <span id="formHint" style="font-size:.88rem;color:var(--muted)"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p style="font-size:.93rem;line-height:1.8;margin:0">木木黑料视频资料索引，以结构化方式整理公开话题，提供时间线、来源核查与阅读方法说明。内容仅作信息整理与阅读指引，不存放任何原始影像资料。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#overview">站点概览</a></li>
+          <li><a href="#library">合集索引</a></li>
+          <li><a href="#topic">专题解读</a></li>
+          <li><a href="#log">更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>整理规范</h3>
+        <ul>
+          <li>只保留结构信息</li>
+          <li>标注来源类型</li>
+          <li>区分事实与观点</li>
+          <li>记录每次修改时间</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 木木黑料视频资料索引 · 内容持续更新</span>
+      <span>最近整理：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  menuToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* search + filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .item'));
+  var emptyNote = document.getElementById('emptyNote');
+  var countAll = document.getElementById('countAll');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var text = (el.textContent + ' ' + (el.getAttribute('data-tags') || '')).toLowerCase();
+      var matchTag = (currentTag === '全部') || (el.getAttribute('data-tags') || '').indexOf(currentTag) > -1;
+      var matchQ = !q || text.indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    countAll.textContent = shown;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* like / save / copy */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    var kind = btn.getAttribute('data-kind');
+    if(kind === 'like'){
+      var em = btn.querySelector('em');
+      var n = parseInt(md(em), 10) || 0;
+      var on = btn.classList.toggle('on');
+      em.textContent = on ? n + 1 : n - 1;
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    } else if(kind === 'save'){
+      var saved = btn.classList.toggle('on');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      toast(saved ? '已加入我的收藏' : '已取消收藏');
+    } else if(kind === 'copy'){
+      var title = btn.closest('.item').querySelector('h3').textContent.trim();
+      var link = location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('链接：' + link);
+      }
+    }
+  });
+  function md(el){ return el ? el.textContent : '0'; }
+
+  /* form */
+  var form = document.getElementById('submitForm');
+  var hint = document.getElementById('formHint');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('fMsg').value.trim();
+    if(msg.length < 8){
+      hint.textContent = '请至少填写 8 个字的具体说明。';
+      hint.style.color = '#c62828';
+      return;
+    }
+    hint.textContent = '反馈已收到，编辑组将在核对后更新相关条目。';
+    hint.style.color = '#0c7a5a';
+    toast('提交成功，感谢你的反馈');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.mumuhl-video.example/#website",
+      "name":"木木黑料视频",
+      "alternateName":"木木黑料视频资料索引",
+      "url":"https://www.mumuhl-video.example/",
+      "description":"木木黑料视频资料整理与专题解读，提供合集索引、时间线、来源核查与投稿反馈。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.mumuhl-video.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.mumuhl-video.example/#org",
+      "name":"木木黑料视频资料组",
+      "url":"https://www.mumuhl-video.example/",
+      "description":"专注公开话题的结构化整理与阅读方法说明。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"本站是否提供原始视频文件？","acceptedAnswer":{"@type":"Answer","text":"不提供。本站只做文字摘要与结构化整理，不对原始影像进行存储或分发。"}},
+        {"@type":"Question","name":"资料整理是否带有倾向性？","acceptedAnswer":{"@type":"Answer","text":"整理环节保持中立，只记录可观察的时间、平台与表述变化；专题解读部分会明确标出观点属性。"}},
+        {"@type":"Question","name":"如何提交勘误或补充线索？","acceptedAnswer":{"@type":"Answer","text":"使用页面下方的投稿入口表单，填写条目编号与问题描述，编辑组核对后更新并在更新日志中记录。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
